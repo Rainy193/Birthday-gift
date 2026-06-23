@@ -1,0 +1,188 @@
+{
+  "milestones": [
+    {
+      "id": "m1",
+      "title": "Pertama Kenal",
+      "date": "10 September 2023",
+      "photo": "",
+      "isIllustration": true,
+      "illustrationIcon": "flower",
+      "story": "Awalnya kita kenal pada saat pendaftaran organisasi di sekolah disitu aku pertama kali melihat dan mengenal dirimu, dan di situ kita bahkan belum berteman."
+    },
+    {
+      "id": "m2",
+      "title": "Pertama Ketemu",
+      "date": "18 September 2023",
+      "photo": "",
+      "isIllustration": true,
+      "illustrationIcon": "map-pin",
+      "story": "Ini pertama kali kita ketemu disaat kita lagi ngerjain challange organisasi disitu kamu nanya kau terkait challangenya dan saat itu menjadi pertama kalinya kita bertemu."
+    },
+    {
+      "id": "m4",
+      "title": "Pertama Foto Bareng",
+      "date": "13 November 2023",
+      "photo": "assets/images/memories/m4.png",
+      "story": "Habis pelantikan organisasi kita sempat foto bersama walau aslinya foto ramean yang aku potong, tapi foto ini sekarang menjadi berarti dan sangat berharga."
+    },
+    {
+      "id": "m3",
+      "title": "Pertama Chatan",
+      "date": "17 November 2023",
+      "photo": "assets/images/memories/m3.png",
+      "story": "Kalau ini sih pertama kali kita chat, disini kamu chat aku karna ada urusan organisasi dan nothing special at this time."
+    },
+    {
+      "id": "m5",
+      "title": "Pertama Telponan",
+      "date": "17 Juni 2024",
+      "photo": "assets/images/memories/m5.png",
+      "story": "Kalo ini si awalnya kita cuma ngobrol ngobrol biasa, tapi keterusan deh sampai berjam jam bahkan sampai pagi. dan ini adalah awal dari kedekatan kita."
+    },
+    {
+      "id": "m6",
+      "title": "Pertama Jalan Bareng",
+      "date": "30 July 2024",
+      "photo": "assets/images/memories/m6.jpg",
+      "story": "Disini kita pertama kali jalan bareng, awalnya si tujuan kita adalah jaga booth organisasi tapi kita memutuskan untuk datang lebih awal bareng bareng dan kita memutuskan untuk jalan-jalan."
+    },
+    {
+      "id": "m7",
+      "title": "Pertama kali Photobooth",
+      "date": "30 July 2024",
+      "photo": "assets/images/memories/m7.jpg",
+      "story": "Kalo ini kita setelah jalan jalan menyempatkan untuk photobooth, dan ini menjadi photobooth pertama kita yang sangat lucu."
+    },
+    {
+      "id": "m8",
+      "title": "Hari Kita Jadian",
+      "date": "19 September 2024",
+      "photo": "assets/images/memories/m8.png",
+      "story": "Hari dimana aku berhasil untuk menyatakan perasaanku kepadamu dan itulah yang menjadi awal dari semua perjalanan kita hingga hari ini."
+    }
+  ],
+  "adventures": [
+    {
+      "id": "a1",
+      "title": "Favorite Food",
+      "icon": "utensils",
+      "photo": "assets/images/memories/a1.png",
+      "story": "Makanan yang paling kamu suka, orang yang sukaa bangett sama udang cumi dan kepiting tapi paling gabisa makan ikan."
+    },
+    {
+      "id": "a2",
+      "title": "Photobooth Collection",
+      "icon": "camera",
+      "photo": "assets/images/memories/a2.png",
+      "story": "Sebagian dari photobooth yang pernah kita buat bersama dan ini menmpunyai memori sendiri untuk kita."
+    },
+    {
+      "id": "a3",
+      "title": "Random Day",
+      "icon": "sun",
+      "photo": "assets/images/memories/a3.png",
+      "story": "Joging TIMEE, ini pertama kali kita pergi joging bareng. and its soo funnn karna setelah itu pergi sarapan"
+    },
+    {
+      "id": "a4",
+      "title": "Sleepy Time",
+      "icon": "bed",
+      "photo": "assets/images/memories/a4.jpg",
+      "story": "Ini waktu kita jalan jalan, aku belum bisa bawa motor dan kita naik gocar. disitu kamu tidur karna cape jalan jalan seharian, and its soo cute"
+    },
+    {
+      "id": "a5",
+      "title": "Special Moment",
+      "icon": "sparkles",
+      "photo": "assets/images/memories/a5.png",
+      "story": "Ini momen dimana aku antar kamu disaat hujan deras untuk pergi PKL dan ini jadi moment random yang sangat special."
+    }
+  ],
+  "museum": [
+    {
+      "id": "ex01",
+      "category": "The Smile",
+      "exhibitNumber": 1,
+      "photo": "assets/images/museum/ex01.jpeg",
+      "story": "Senyumanmu itu manis bangett, ada sesuatu yang berbeda dari senyumanmu dan itu yang ngebuat senyumanmu itu sangat special, senyuman yang bisa membuat dunia terasa menjadi lebih baik dan lebih indah dari sebelumnya. "
+    },
+    {
+      "id": "ex02",
+      "category": "The Observer",
+      "exhibitNumber": 2,
+      "photo": "assets/images/museum/ex02.png",
+      "story": "You always see things that others don't, and I think that's one of the most special things about you. You not only take the picture but u made and take the moment."
+    },
+    {
+      "id": "ex03",
+      "category": "The Chaos",
+      "exhibitNumber": 3,
+      "photo": "assets/images/museum/ex03.png",
+      "story": "Dibalik dirimu yang cantik ini ada pribadi yang random dan sangat lucu, kadang ada hal-hal absurd yang membuat semua momen pada dirimu menjadi lebih menarik dan menyenangkan."
+    },
+    {
+      "id": "ex04",
+      "category": "The Eyes",
+      "exhibitNumber": 4,
+      "photo": "assets/images/museum/ex04.png",
+      "story": "Matamu yang sangat indah dan cantik memancarkan begitu banyak hal yang tidak bisa di ungkapkan dengan kata kata. Dimana mata yang selalu menunjukan perasaanmu ketika lelah, sedih, senang, emosi dan hal hal lainnya. "
+    },
+    {
+      "id": "ex05",
+      "category": "The Parner in Crime",
+      "exhibitNumber": 5,
+      "photo": "assets/images/museum/ex05.png",
+      "story": "Hal hal random yang kita lakukan kadang membuat sebuah kenangan yang tak terlupakan. dari hal hal kecil hingga hal hal besar selalu membuatku berharga dan berarti."
+    },
+    {
+      "id": "ex06",
+      "category": "The Sunshine",
+      "exhibitNumber": 6,
+      "photo": "assets/images/museum/ex06.png",
+      "story": "At the basic day and nothing special, u can give your shine and make a beautiful day with your self. Tak perlu banyak hal cukup kehadiranmu saja bisa membuat suasana menjadi lebih hangat dan berharga."
+    },
+    {
+      "id": "ex07",
+      "category": "The Home",
+      "exhibitNumber": 7,
+      "photo": "assets/images/museum/ex07.png",
+      "story": "Rumah tidak hanya tentang tempat, terkadang rumah bisa saja seseorang yang kita cintai. So many comfort place in this world, but the best comfort place is your side. Karna bersamamu aku merasaa aman dan nyaman."
+    },
+    {
+      "id": "ex08",
+      "category": "The Kindness",
+      "exhibitNumber": 8,
+      "photo": "assets/images/museum/ex08.png",
+      "story": "U always care about the people around you. A litle but it make everyone feel safe in you, dan semuanya menjadi sangat berarti."
+    },
+    {
+      "id": "ex09",
+      "category": "The Little Dream",
+      "exhibitNumber": 9,
+      "photo": "assets/images/museum/ex09.png",
+      "story": "Kamu selalu punya harapan, rencana, dan impian impian kecil yang ingin dicapai. dan aku selalu berharap agar hal hal yang kamu impikan dapat tercapai, aku selalu bahagia ketika kamu bisa mencapai apa yang kamu inginkan."
+    }
+  ],
+  "photobooth": [
+    { "id": "pb1", "image": "assets/images/photobooth/pb1.png" },
+    { "id": "pb2", "image": "assets/images/photobooth/pb2.png" },
+    { "id": "pb3", "image": "assets/images/photobooth/pb3.png" },
+    { "id": "pb4", "image": "assets/images/photobooth/pb4.png" },
+    { "id": "pb5", "image": "assets/images/photobooth/pb5.png" },
+    { "id": "pb6", "image": "assets/images/photobooth/pb6.png" },
+    { "id": "pb7", "image": "assets/images/photobooth/pb7.png" },
+    { "id": "pb8", "image": "assets/images/photobooth/pb8.png" },
+    { "id": "pb9", "image": "assets/images/photobooth/pb9.png" },
+    { "id": "pb10", "image": "assets/images/photobooth/pb10.png" },
+    { "id": "pb11", "image": "assets/images/photobooth/pb11.png" },
+    { "id": "pb12", "image": "assets/images/photobooth/pb12.png" },
+    { "id": "pb13", "image": "assets/images/photobooth/pb13.png" },
+    { "id": "pb14", "image": "assets/images/photobooth/pb14.png" },
+    { "id": "pb15", "image": "assets/images/photobooth/pb15.png" },
+    { "id": "pb16", "image": "assets/images/photobooth/pb16.png" },
+    { "id": "pb17", "image": "assets/images/photobooth/pb17.png" },
+    { "id": "pb18", "image": "assets/images/photobooth/pb18.jpg" },
+    { "id": "pb19", "image": "assets/images/photobooth/pb19.png" },
+    { "id": "pb20", "image": "assets/images/photobooth/pb20.jpg" }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "secrets": [
+    {
+      "id": "s1",
+      "title": "The Way You Laugh",
+      "icon": "laugh",
+      "text": "The way you laugh always makes me smile too. It's genuine, contagious, and somehow capable of making even the most ordinary moments feel special."
+    },
+    {
+      "id": "s2",
+      "title": "The Way You Care",
+      "icon": "hand-heart",
+      "text": "You care about people more than you realize. Whether it's through your words or small actions, you always find a way to make others feel seen and appreciated."
+    },
+    {
+      "id": "s3",
+      "title": "The Way You Get Excited",
+      "icon": "sparkles",
+      "text": "I love how passionate you become when talking about something you enjoy. Seeing your eyes light up while telling a story is one of my favorite things."
+    },
+    {
+      "id": "s4",
+      "title": "The Way You Stay Strong",
+      "icon": "shield",
+      "text": "Even when things get difficult, you keep moving forward. You may not always notice it yourself, but your strength is something I truly admire."
+    },
+    {
+      "id": "s5",
+      "title": "The Way You Listen",
+      "icon": "message-circle",
+      "text": "You have a way of making people feel heard. Even during the simplest conversations, you make others feel like what they're saying matters."
+    },
+    {
+      "id": "s6",
+      "title": "The Way You Smile",
+      "icon": "smile",
+      "text": "Some smiles are beautiful because of how they look. Yours is beautiful because of how it makes people feel."
+    },
+    {
+      "id": "s7",
+      "title": "The Way You Try",
+      "icon": "activity",
+      "text": "I admire how you keep trying, even when things don't go as planned. Your effort often goes unnoticed, but it never goes unappreciated."
+    },
+    {
+      "id": "s8",
+      "title": "The Way You Make Ordinary Days Better",
+      "icon": "sun",
+      "text": "Some days aren't memorable because of what happened. They're memorable simply because I got to spend them with you."
+    },
+    {
+      "id": "s9",
+      "title": "The Way You Remember Little Things",
+      "icon": "bookmark",
+      "text": "You often remember details that most people would forget. It's a small thing, but it means a lot more than you probably realize."
+    },
+    {
+      "id": "s10",
+      "title": "The Way You Support Others",
+      "icon": "heart-handshake",
+      "text": "You always seem to know when someone needs encouragement. Your kindness has helped more people than you think."
+    },
+    {
+      "id": "s11",
+      "title": "The Way You Are Yourself",
+      "icon": "star",
+      "text": "In a world where many people try to be someone else, I love that you're simply you."
+    },
+    {
+      "id": "s12",
+      "title": "The Way You Exist",
+      "icon": "infinity",
+      "text": "Out of all the people I could have met, somehow life led me to you. And honestly, I'm grateful it did."
+    }
+  ],
+  "appreciations": [
+    { "id": "ap1", "text": "Terima kasih sudah menjadi tempat ternyamanku untuk pulang." },
+    { "id": "ap2", "text": "Terima kasih sudah selalu sabar, bahkan saat aku di titik paling menyebalkan." },
+    { "id": "ap3", "text": "Terima kasih sudah membuatku percaya bahwa aku layak dicintai." },
+    { "id": "ap4", "text": "Terima kasih sudah menjadi alasan aku ingin jadi versi terbaik dari diriku." }
+  ],
+  "counters": [
+    { "label": "Smiles Created", "value": 100, "suffix": "+" },
+    { "label": "Times You Made My Day Better", "value": 999, "suffix": "+" },
+    { "label": "Reasons Why You Matter", "value": 1000000, "suffix": "" }
+  ],
+  "letter": {
+    "password": "190924",
+    "sections": [
+      {
+        "title": "Terima Kasih",
+        "content": "Dear Sayangku Tasya Putri Azzahra,\n\nSelamat ulang tahun sayangku.\n today its your special day, hari dimana kamu lahir di dunia dan hari ini kamu telah bertambah 1 tahun. Hari ini sayangku telah berumur 18 Tahun dan kamu sudah dewasa tapi aku tetap melihatmu sebagai anak kecil yang lucu.\n\nTerimakasih yaa kamu udah bertahan sejauh ini, kamu bisa melewati semua tantangan yang ada mulai dari hal hal yang kecil hingga tantangan yang besar. AKU BANGGA BANGETT SAMAA KAMU, karna tidak semua orang bisa sekuat kamu dan kamu survive!!\n\nSebelum memulai semuanya, i only wanna to say something small but had a big meaning...\n Thankyouu sayangggkuu!!\nim so happy because i can be a part of your life.. makasih ya udah mau berbagi banyak hal sama aku, bisa ngerasain naik turunnya emosi kamu, bisa liat kamu senyum dan ketawa, bisa liat kamu sedih dan bisa hibur kamu. I Love U SOOO MUCHHH!!!"
+      },
+      {
+        "title": "Apresiasi",
+        "content": "Aku kagum banget sama kamuu sayang, banyak sekali hal yang udah kamu kerjain dan kamu bisa melewati itu semua, mulai dari sekolah hingga kerja. IM SOO PROUD OF UU SAYANGGG, banyak hal yang telah kamu lewatin banyak prestasi yang kamu raih. aku selalu berharap untuk kamu mendapatkan banyak hal hal baik, sukses selalu yang sayangku.. semoga kamu bisa mendapatkan kerjaan yang bagus dan kamu bisa melewatinya.\n Banyak sekali masalah yang datang dalam kehidupanmu selama 18 Tahun ini, tapi kamu bisa melewati semua itu satu demi satu masalah yang datang kamu selesaikan dan itu ngebuat kamu KERENN BANGETT SAYANGGKUU..aku bangga sama kamu\n Aku adalah orang yang akan selalu bangga sama kamu atas semua hal yang akan kamu kerjakan sayangg. IM ALWAYS PROUDDD OF YOUUUUUU!!!   "
+      },
+      {
+        "title": "Harapan",
+        "content": "Tentunya di hari istimewa ini aku punya banyak sekali harapan untuk kamu. SEMOGAAAA semua hal hal yang baik akan datang kepada kamu, aku juga berharap untuk semua hal yang kamu impikan dan kamu inginkan dapat terwujud dalam hidupmu.\n Aku tau hidupmu tidaklah mudah banyak sekali masalah dan hal hal buruk yang terkadang datang kepadamu tapi aku percaya ketika kamu bisa melewati itu semua maka hal hal baik dan semua yang kamu impikan dapat terwujud.\n\n Aku selalu berdoa dan berharap agar kehidupanmu selalu baik dan hal hal baik saja yang datang sama kamu, dan kamu selalu di lindungi oleh Tuhan, tetap sehat selalu dan jangan lupa bahagia yaa sayangku.\nDan harapan terbesarku adalah semogaa kitaa bisaa selalu bersamaa dalam kebaikan dan hal hal positif, dan bisaa selalu saling mendukung satu sama lain.\n\n Dan di hari ulang tahunmu ini, aku hanya bisa berharap yang terbaik untukmu dan semoga semua harapanmu dapat terwujud. I LOVE YOUUUUU SOOO MUCHHHH!!! ❤️"
+      },
+      {
+        "title": "Penutup",
+        "content": "Selamat ulang tahun, Sayangku Cintaku My Love My Honey, SAYANGGKUU TASYAA PUTRII AZZAHRA. ❤️\n\nBanyak hal yang telah kita lewati bersama, 3 tahun ulang tahunmu aku telah mengikuti dan menemaninya bersamamu, dan semua itu membuatku tersadar. Ternyata bertambahnya usia itu menandakan waktu kita yang berkurang dimana itu membuat segala sesuatu yang kita kerjakan semakin berarti.\n Ternyata jika dijalani bersama sama hal hal sekecil apapun akan terasa maknanya jika di syukuri. Terimakasih banyak sayangku atas kehadiranmu dalam hidupku, atas banyak hal hal baik yang telah kau buat dan kerjakan untukku.\n Aku senang banget bisa ketemu kamu di sela sela hidup ini walau kita tidak bisa bersama sama selamanya tapi kita akan tetap menjadi sebuah cerita, kisah yang tidak akan pernah terganti dan tetap memiliki ruang tersendiri di hati.\n\n Sebelum semuanya selesaii aku tidak lelah lelah untuk mengucapkan terimakasihh sudah bisaa ada sampai sejauh ini. You dont know how much i love you ❤️.\n Makasih untuk semuanya sayanggku, bertahan lebih lama dan terus menjadi orang baik yaa. \n\n SAYANGGKUU GOO GOO ENJOYING YOUR LIFEE, AKUU AKAN SELALU ADA UNTUK SUPPORT KAMUU DAN AKU AKAN SELALU BANGGA DENGAN APAPUN ITUUUUU!!!  ❤️.\n\n Makasih yaa udah baca sampe ujung ini, Enjoying your life sayangg. Proud of uu cintaakuu\n HAPPYY BIRTHDAYY YAA SAYANGGKUU \n Best regard, \n Kevin Timothy Adiel\n Pacarmu yang terbaik"
+      }
+    ]
+  },
+  "gifts": [
+    {
+      "id": "g1",
+      "type": "photo",
+      "title": "A Silly Memory",
+      "icon": "camera",
+      "photo": "assets/images/gifts/funny.png",
+      "caption": "Foto random yang cukup anehh. tapi kalau di liat liat jadii foto yang lucu juga walau random "
+    },
+    {
+      "id": "g2",
+      "type": "playlist",
+      "title": "Favorite Song",
+      "icon": "music",
+      "songs": [
+        { "title": "Membasuh", "artist": "Hindia" },
+        { "title": "The One That Got Away", "artist": "Katy Perry" },
+        { "title": "Tuhan Sebut Sia-Sia", "artist": "Amigdala" },
+        { "title": "Hitamku", "artist": "Andra and the BackBone " },
+        { "title": "Merry Christmas, I Miss You", "artist": "Alex Crichton" }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "voicenote",
+      "title": "My Voice For You",
+      "icon": "mic",
+      "password": "190924",
+      "audio": "assets/audio/voice-note.mp3",
+      "caption": "Tekan play dan dengarkan... ini pesan khusus untukmu."
+    },
+    {
+      "id": "g4",
+      "type": "video",
+      "title": "A Surprise Clip",
+      "icon": "video",
+      "video": "assets/video/gift-video.mp4",
+      "caption": "Video kecil yang mungkin tidak terlalu bagus dan kadang aneh tapi ini khusus untukmu."
+    },
+    {
+      "id": "g5",
+      "type": "letter",
+      "title": "A Mini Letter",
+      "icon": "mail",
+      "content": "Tasya,\n\nIni bukan surat utamanya. A little reminder for you:\n\nYou're soo cool, u always being your self and u deserve to get many good things in your life.\n\nKeep that in your mind.\nI love you Sayangg ❤️"
+    }
+  ],
+  "epilogue": {
+    "closingLine": "This journey ends here. But our story doesn't.",
+    "togetherSince": "2024-09-19",
+    "finalMessage": "Thank You For Being Your Self and Born to this world sayangg. I lovee u soo much ❤️"
+  }
+}

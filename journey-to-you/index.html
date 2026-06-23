@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="id" class="lenis">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A personal birthday journey for someone special.">
+  <title>Tasya Journey ❤️</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (Play CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'bg-primary': '#FFF8F5',
+            'bg-secondary': '#FAF4F1',
+            'accent-pink': '#F5D7D7',
+            'accent-rose': '#D8A7A7',
+            'text-primary': '#2D2D2D',
+            'text-secondary': '#6B6B6B',
+            'gold': '#E9C46A',
+          },
+          fontFamily: {
+            heading: ['Dancing Script', 'cursive'],
+            body: ['Poppins', 'sans-serif'],
+            quote: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css?v=2.0.0">
+</head>
+<body class="font-body">
+
+  <!-- ============================== -->
+  <!-- SCENE 0 — LOADING EXPERIENCE   -->
+  <!-- ============================== -->
+  <div id="scene-0" class="scene scene--dark" role="status" aria-label="Loading">
+    <div class="scene__content flex flex-col items-center justify-center min-h-screen">
+      <div class="loader__logo font-heading">Tasya Journey</div>
+      <div class="loader__bar-container">
+        <div class="loader__bar"></div>
+      </div>
+      <p class="loader__text">Loading Memories...</p>
+    </div>
+  </div>
+
+  <!-- ============================== -->
+  <!-- SCENE 1 — OPENING              -->
+  <!-- ============================== -->
+  <section id="scene-1" class="scene scene--dark">
+    <div id="particles-scene-1" class="scene__particles"></div>
+    <div class="scene__content flex flex-col items-center justify-center min-h-screen text-center">
+      <div class="opening__text">
+        <p data-typewriter="Hai, My Pretty Lovely Girl..."></p>
+        <p data-typewriter="Tasya Putri Azzahra."></p>
+        <p data-typewriter="I Made Something Special for You."></p>
+        <p data-typewriter="A Little Gift From My Heart."></p>
+        <p data-typewriter="Are You Ready?"></p>
+      </div>
+      <button id="btn-begin" class="btn-begin" aria-label="Begin the journey">
+        <i data-lucide="sparkles" class="inline-block mr-2 w-5 h-5 align-text-bottom"></i> Begin Journey
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 2 — THE BEGINNING        -->
+  <!-- ============================== -->
+  <section id="scene-2" class="scene scene--light">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">The Beginning</h2>
+        <p class="scene__heading-subtitle">Where it all started — our first moments together.</p>
+      </div>
+      <div class="timeline-container">
+        <div class="timeline__line"></div>
+        <div id="timeline-cards" class="timeline__scroll">
+          <!-- Cards injected by JS -->
+        </div>
+        <div class="timeline__hint" id="timeline-hint">
+          <span class="timeline__hint-text">Swipe untuk lihat lebih banyak</span>
+          <span class="timeline__hint-arrow">→</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 3 — THE ADVENTURES       -->
+  <!-- ============================== -->
+  <section id="scene-3" class="scene scene--cream">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">The Adventures</h2>
+        <p class="scene__heading-subtitle">Tap each moment to relive our stories.</p>
+      </div>
+      <div id="adventures-map" class="adventures__map">
+        <!-- Nodes injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 4 — THINGS YOU NEVER KNEW -->
+  <!-- ============================== -->
+  <section id="scene-4" class="scene scene--dark">
+    <div id="particles-scene-4" class="scene__particles"></div>
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">Little Things I Love About You</h2>
+        <p class="scene__heading-subtitle">Things that I love about you. Tap each card to reveal.</p>
+      </div>
+      <div id="secrets-grid" class="secrets__grid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 5 — BIRTHDAY MUSEUM      -->
+  <!-- ============================== -->
+  <section id="scene-5" class="scene scene--light">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">Birthday Museum</h2>
+        <p class="scene__heading-subtitle">An exhibition of everything that makes you, you.</p>
+      </div>
+      <div id="museum-grid" class="museum__grid">
+        <!-- Exhibits injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 6 — WHY YOU MATTER       -->
+  <!-- ============================== -->
+  <section id="scene-6" class="scene scene--cream">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">Why You Matter</h2>
+        <p class="scene__heading-subtitle">Some things are too important not to say out loud.</p>
+      </div>
+      <div id="counters-container" class="counters">
+        <!-- Counters injected by JS -->
+      </div>
+      <div id="appreciation-cards" class="appreciation-cards">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE PHOTOBOOTH — ARCHIVE     -->
+  <!-- ============================== -->
+  <section id="scene-photobooth" class="scene scene--cream">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">Photobooth Archive</h2>
+        <p class="scene__heading-subtitle">A collection of our favorite strips.</p>
+      </div>
+      <div id="photobooth-collage" class="photobooth__collage">
+        <!-- Photobooth strips injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 7 — GIFT ROOM            -->
+  <!-- ============================== -->
+  <section id="scene-7" class="scene scene--dark">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">Gift Room</h2>
+        <p class="scene__heading-subtitle">Five gifts, wrapped with love. Open them all to unlock the final surprise.</p>
+      </div>
+      <p id="gifts-progress" class="gifts__progress">0 / 5 Gifts Opened</p>
+      <div id="gifts-grid" class="gifts__grid">
+        <!-- Gifts injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 8 — THE FINAL DOOR       -->
+  <!-- ============================== -->
+  <section id="scene-8" class="scene scene--dark">
+    <div class="scene__content flex flex-col items-center justify-center min-h-screen">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">The Final Door</h2>
+        <p class="scene__heading-subtitle">Something special awaits behind this door...</p>
+      </div>
+      <div class="door-container">
+        <div class="door">
+          <div class="door__glow"></div>
+          <div class="door__handle"></div>
+        </div>
+      </div>
+      <button id="btn-final-door" class="btn-final" disabled aria-label="Open final gift">
+        Open all 5 gifts first...
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 9 — BIRTHDAY CELEBRATION -->
+  <!-- ============================== -->
+  <section id="scene-9" class="scene scene--dark">
+    <div id="particles-scene-9" class="scene__particles" style="pointer-events:none;"></div>
+    <div class="scene__content flex flex-col items-center justify-center min-h-screen">
+      <div class="celebration__text">
+        <h1 class="celebration__title">HAPPY BIRTHDAY<br>TASYA</h1>
+        <div class="celebration__heart">
+          <i data-lucide="heart" class="inline-block mx-auto text-rose-300" style="width: 80px; height: 80px;"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 10 — BIRTHDAY LETTER     -->
+  <!-- ============================== -->
+  <section id="scene-10" class="scene scene--light">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">A Letter For You</h2>
+        <p class="scene__heading-subtitle">Tap the envelope to read my letter.</p>
+      </div>
+
+      <!-- Envelope -->
+      <div id="envelope" class="envelope" role="button" tabindex="0" aria-label="Open envelope">
+        <div class="envelope__body">
+          <div class="envelope__flap"></div>
+          <div class="envelope__seal">
+            <i data-lucide="heart" style="color: white; width: 24px; height: 24px;"></i>
+          </div>
+        </div>
+        <p class="envelope__label">Tap to open</p>
+      </div>
+
+      <!-- Letter Content (hidden until envelope opened) -->
+      <div id="letter-content" class="letter-content">
+        <div id="letter-sections">
+          <!-- Sections injected by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 11 — VIDEO MESSAGE       -->
+  <!-- ============================== -->
+  <section id="scene-11" class="scene scene--dark">
+    <div class="scene__content">
+      <div class="scene__heading">
+        <h2 class="scene__heading-title">A Message For You</h2>
+        <p class="scene__heading-subtitle">Press play to watch my video message.</p>
+      </div>
+
+      <div class="video-player">
+        <video id="main-video" preload="metadata" playsinline>
+          <source src="assets/video/final-message.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <div class="video-player__overlay" id="video-overlay">
+          <div class="video-player__play-btn">
+            <div class="video-player__play-icon"></div>
+          </div>
+        </div>
+      </div>
+      <div id="video-fallback" class="video-fallback">
+        <p>Video sedang dimuat... Jika gagal, mungkin file belum tersedia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- SCENE 12 — EPILOGUE            -->
+  <!-- ============================== -->
+  <section id="scene-12" class="scene scene--dark">
+    <div id="particles-scene-12" class="scene__particles"></div>
+    <div class="scene__content flex flex-col items-center justify-center min-h-screen text-center">
+      <p class="epilogue__closing font-quote">
+        This journey ends here.<br>
+        But our story doesn't.
+      </p>
+
+      <div class="epilogue__counter">
+        <p class="epilogue__counter-label">Together For</p>
+        <p class="epilogue__counter-value"><span id="epilogue-days">---</span></p>
+        <p class="epilogue__counter-unit">Days & Counting ∞</p>
+      </div>
+
+      <div class="epilogue__final">
+        <p class="epilogue__final-text flex items-center justify-center gap-2">
+          Thank You For Being Born <i data-lucide="heart" class="inline-block text-gold fill-gold" style="width: 28px; height: 28px; vertical-align: middle;"></i>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- MODALS                          -->
+  <!-- ============================== -->
+
+  <!-- Adventure Modal -->
+  <div id="adventure-modal-overlay" class="modal-overlay">
+    <button class="modal__close" data-modal-close="adventure-modal-overlay" aria-label="Close">✕</button>
+    <div id="adventure-modal" class="modal" data-lenis-prevent>
+      <img class="modal__image" src="" alt="" loading="lazy"
+           onerror="this.style.background='linear-gradient(135deg, #F5D7D7, #FAF4F1)'">
+      <div class="modal__body">
+        <h3 class="modal__title"></h3>
+        <p class="modal__text"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gift Modal -->
+  <div id="gift-modal-overlay" class="modal-overlay">
+    <button class="modal__close" data-modal-close="gift-modal-overlay" aria-label="Close">✕</button>
+    <div id="gift-modal" class="modal modal--dark" data-lenis-prevent>
+      <div class="gift-modal__content">
+        <!-- Content injected by gifts.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Photobooth Modal -->
+  <div id="photobooth-modal-overlay" class="modal-overlay">
+    <button class="modal__close" data-modal-close="photobooth-modal-overlay" aria-label="Close">✕</button>
+    <div id="photobooth-modal" class="modal modal--photobooth" data-lenis-prevent>
+      <div class="photobooth-modal__body">
+        <img class="photobooth-modal__image" src="" alt="Photobooth Strip" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <!-- Letter Password Modal -->
+  <div id="letter-password-modal-overlay" class="modal-overlay">
+    <button class="modal__close" data-modal-close="letter-password-modal-overlay" aria-label="Close">✕</button>
+    <div id="letter-password-modal" class="modal modal--dark" style="max-width: 360px;" data-lenis-prevent>
+      <div class="gift-modal__content">
+        <div class="gift-modal__icon">🔒</div>
+        <h3 class="gift-modal__title">Letter is Locked</h3>
+        <div class="password-box">
+          <p style="color:var(--text-light-secondary); font-size:0.85rem; margin-bottom:0.75rem; line-height:1.5;">Masukkan kata sandi untuk membuka surat utama:</p>
+          <input type="password" class="password-input" id="letter-password-input" placeholder="Kata sandi...">
+          <button class="password-btn" id="letter-password-btn">Buka</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== -->
+  <!-- EASTER EGG OVERLAYS            -->
+  <!-- ============================== -->
+
+  <!-- Secret Gallery (Logo 5x click) -->
+  <div id="secret-gallery" class="secret-gallery">
+    <h2 class="secret-gallery__title flex items-center justify-center gap-2">
+      <i data-lucide="terminal" class="text-gold" style="width: 24px; height: 24px;"></i> Developer Mode
+    </h2>
+    <p style="color:var(--text-light-secondary); margin-bottom:1rem; font-size:0.85rem;">
+      You found the secret gallery! Here are our silliest photos:
+    </p>
+    <div class="secret-gallery__grid">
+      <div style="aspect-ratio:1; background:linear-gradient(135deg, #F5D7D7, #D8A7A7); border-radius:12px; display:flex; align-items:center; justify-content:center;"><i data-lucide="camera" style="width: 32px; height: 32px; color: white;"></i></div>
+      <div style="aspect-ratio:1; background:linear-gradient(135deg, #E9C46A, #f0d67b); border-radius:12px; display:flex; align-items:center; justify-content:center;"><i data-lucide="laugh" style="width: 32px; height: 32px; color: white;"></i></div>
+      <div style="aspect-ratio:1; background:linear-gradient(135deg, #F5D7D7, #D8A7A7); border-radius:12px; display:flex; align-items:center; justify-content:center;"><i data-lucide="smile" style="width: 32px; height: 32px; color: white;"></i></div>
+      <div style="aspect-ratio:1; background:linear-gradient(135deg, #E9C46A, #f0d67b); border-radius:12px; display:flex; align-items:center; justify-content:center;"><i data-lucide="heart" style="width: 32px; height: 32px; color: white;"></i></div>
+    </div>
+    <button class="secret-gallery__close" onclick="EasterEggs.hideSecretGallery()">Close Secret Gallery</button>
+  </div>
+
+  <!-- Birthday Cake Easter Egg -->
+  <div id="cake-easter-egg" class="cake-easter-egg">
+    <p style="color:var(--text-light-secondary); font-size:0.9rem; margin-bottom:1rem;">Make a wish and tap the cake!</p>
+    <div id="cake-emoji" class="cake" role="button" tabindex="0" aria-label="Blow out candle">
+      <i data-lucide="cake" style="width: 80px; height: 80px; color: var(--gold); filter: drop-shadow(0 0 10px rgba(233,196,106,0.3));"></i>
+    </div>
+    <p class="cake__wish-text"></p>
+    <button style="margin-top:2rem; background:transparent; border:1px solid rgba(255,255,255,0.2); color:var(--text-light-secondary); padding:0.5rem 1.5rem; border-radius:999px; cursor:pointer; font-family:inherit; min-width:44px; min-height:44px;"
+            onclick="EasterEggs.hideCakeEasterEgg()">Close</button>
+  </div>
+
+  <!-- White Flash Overlay (for Scene 8 → 9 transition) -->
+  <div id="flash-overlay" class="flash-overlay"></div>
+
+  <!-- ============================== -->
+  <!-- GLOBAL: MUTE BUTTON            -->
+  <!-- ============================== -->
+  <button id="mute-toggle" class="mute-toggle" aria-label="Mute audio">
+    <i data-lucide="volume-2" id="mute-icon" style="width: 24px; height: 24px;"></i>
+  </button>
+
+  <!-- ============================== -->
+  <!-- GLOBAL: LOGO (for Easter Egg)  -->
+  <!-- ============================== -->
+  <a href="#" id="site-logo" 
+     style="position:fixed; top:1rem; left:1rem; font-family:'Dancing Script',cursive; font-size:1rem; color:rgba(233,196,106,0.6); text-decoration:none; z-index:40; user-select:none;"
+     aria-label="Tasya Journey logo">
+    TJ
+  </a>
+
+  <!-- ============================== -->
+  <!-- SCRIPTS                         -->
+  <!-- ============================== -->
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <!-- tsParticles -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- App Modules -->
+  <script src="js/particles.js?v=2.0.0"></script>
+  <script src="js/audio.js?v=2.0.0"></script>
+  <script src="js/animations.js?v=2.0.0"></script>
+  <script src="js/gifts.js?v=2.0.0"></script>
+  <script src="js/easter-eggs.js?v=2.0.0"></script>
+  <script src="js/main.js?v=2.0.0"></script>
+
+</body>
+</html>
